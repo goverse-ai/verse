@@ -1,0 +1,14 @@
+node_modules
+out
+dist
+coverage
+.vite
+*.tsbuildinfo
+.env
+.env.local
+.state
+.playwright
+.policy-fixture
+.eval-fixture
+.eval-reports
+.agent-serve

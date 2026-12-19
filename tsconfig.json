@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": [
+    "apps/**/*.ts",
+    "apps/**/*.tsx",
+    "packages/**/*.ts",
+    "packages/**/*.tsx",
+    "agents/**/*.ts",
+    "vitest.config.ts",
+    "packages/evals/src/**/*.ts"
+  ],
+  "exclude": ["**/node_modules", "**/out", "**/dist", "**/coverage"]
+}

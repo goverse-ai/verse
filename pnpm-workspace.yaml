@@ -1,0 +1,37 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "agents/*"
+
+nodeLinker: isolated
+preferWorkspacePackages: true
+sharedWorkspaceLockfile: true
+ignoreWorkspaceCycles: true
+catalogMode: prefer
+minimumReleaseAge: 0
+
+allowBuilds:
+  electron: true
+  esbuild: true
+  lefthook: true
+  playwright: true
+
+catalog:
+  "@tailwindcss/vite": ^4.3.5
+  "@types/node": ^24.19.5
+  "@types/react": ^19.3.4
+  "@types/react-dom": ^19.3.0
+  "@types/ws": ^8.18.2
+  "@vitejs/plugin-react": ^6.3.1
+  electron: ^45.8.2
+  electron-vite: ^6.0.0
+  esbuild: ^0.28.2
+  playwright: ^1.66.1
+  react: ^19.3.1
+  react-dom: ^19.3.1
+  tailwindcss: ^4.3.5
+  tsx: ^4.23.16
+  typescript: ^7.1.2
+  vite: ^8.4.4
+  ws: ^8.23.4
+  vitest: ^5.1.2

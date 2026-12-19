@@ -1,0 +1,21 @@
+{
+  "slug": "verse",
+  "version": 1,
+  "name": "verse",
+  "description": "Orchestrate local work: plan todos, use this machine, and name a specialist when the person should switch.",
+  "model": "auto",
+  "packs": [
+    "filesystem",
+    "terminal",
+    "browser",
+    "desktop",
+    "skill",
+    "hub",
+    "memory",
+    "todo",
+    "a2a"
+  ],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/manager-work", "bot/skills/hub-add"],
+  "context": ["bot/context.md"]
+}

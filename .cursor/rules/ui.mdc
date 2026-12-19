@@ -1,0 +1,10 @@
+---
+description: Shared window and app renderers
+globs: packages/ui/**,apps/desktop/src/**,apps/web/src/**,apps/vc/src/**
+alwaysApply: false
+---
+
+- `@verse/ui` is the shared window. Desktop, web, and the git window use it.
+- Desktop and web share the local desktop operator. The git window keeps the terminal header and tabs.
+- Renderers talk to the gateway client. They do not call the model.
+- Do not read or display API keys in UI code.

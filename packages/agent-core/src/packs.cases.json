@@ -1,0 +1,22 @@
+[
+  {
+    "name": "refuses an empty mount",
+    "packs": [],
+    "refused": "No pack is mounted."
+  },
+  {
+    "name": "refuses an unknown slug",
+    "packs": [{ "slug": "mail", "contractVersion": 1 }],
+    "refusedIncludes": "mail"
+  },
+  {
+    "name": "refuses a wrong contract version",
+    "packs": [{ "slug": "git", "contractVersion": 1 }],
+    "refusedIncludes": "contract version"
+  },
+  {
+    "name": "mounts a known pack",
+    "packs": [{ "slug": "git", "contractVersion": 2 }],
+    "mounted": [{ "slug": "git", "contractVersion": 2 }]
+  }
+]

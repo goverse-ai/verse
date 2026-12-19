@@ -1,0 +1,11 @@
+{
+  "slug": "scratch",
+  "version": 1,
+  "name": "Specialist",
+  "description": "A focused local agent with its own skill, hub add, and memory.",
+  "model": "auto",
+  "packs": ["skill", "hub", "memory"],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/specialist-work"],
+  "context": ["bot/context.md"]
+}

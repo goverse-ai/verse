@@ -1,0 +1,11 @@
+{
+  "slug": "desktop",
+  "version": 1,
+  "name": "desktop",
+  "description": "Control the Windows desktop: focus, click, and type.",
+  "model": "auto",
+  "packs": ["desktop", "skill", "memory"],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/desktop-work"],
+  "context": ["bot/context.md"]
+}

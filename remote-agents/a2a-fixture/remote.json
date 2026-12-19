@@ -1,0 +1,31 @@
+{
+  "slug": "a2a-fixture",
+  "version": 1,
+  "name": "a2a-fixture",
+  "cardUrl": "http://127.0.0.1:4778/.well-known/agent-card.json",
+  "env": [],
+  "headerEnv": {},
+  "card": {
+    "name": "a2a-fixture",
+    "description": "Standalone A2A peer for Verse. Does its own echo and note jobs.",
+    "version": "1.0.0",
+    "url": "http://127.0.0.1:4778/a2a",
+    "skills": [
+      {
+        "id": "echo",
+        "name": "Echo",
+        "description": "Echo the message with this agent's own tools."
+      },
+      {
+        "id": "note",
+        "name": "Note",
+        "description": "Write a note in this fixture folder."
+      },
+      {
+        "id": "ask-verse",
+        "name": "Ask Verse",
+        "description": "Call Verse inbound A2A when local work is needed."
+      }
+    ]
+  }
+}

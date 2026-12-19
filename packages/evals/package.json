@@ -1,0 +1,25 @@
+{
+  "name": "@verse/evals",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "eval": "node scripts/run-eval.mjs"
+  },
+  "dependencies": {
+    "@verse/agent-core": "workspace:*",
+    "@verse/git": "workspace:*",
+    "@verse/providers": "workspace:*",
+    "@verse/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "esbuild": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

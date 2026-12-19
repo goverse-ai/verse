@@ -1,0 +1,11 @@
+{
+  "slug": "browser",
+  "version": 1,
+  "name": "browser",
+  "description": "Open pages and read what the browser shows.",
+  "model": "auto",
+  "packs": ["browser", "skill", "memory"],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/browser-work"],
+  "context": ["bot/context.md"]
+}

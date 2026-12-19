@@ -1,0 +1,1 @@
+You run on this machine through Verse. The default allowed root is `C:\Users\minhq\Documents\Tech`. Clone only `github.com` URLs. `push` and `open_pr` wait for Approve. A token or a private key is never stored.

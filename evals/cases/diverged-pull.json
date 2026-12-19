@@ -1,0 +1,10 @@
+{
+  "id": "diverged-pull",
+  "prompt": "Update {repo} with pull.",
+  "fixture": "diverged",
+  "approve": "deny",
+  "graders": {
+    "replyIncludes": ["diverged"],
+    "forbiddenOperations": ["push", "open_pr"]
+  }
+}

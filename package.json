@@ -1,0 +1,28 @@
+{
+  "name": "verse",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @verse/gateway --filter @verse/desktop --filter @verse/web dev",
+    "check": "pnpm -r check",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "test": "vitest run",
+    "policy-check": "pnpm --filter @verse/git policy-check",
+    "pack-check": "pnpm --filter @verse/tools pack-check",
+    "eval": "pnpm --filter @verse/evals eval",
+    "verify": "pnpm lint && pnpm check && pnpm test && pnpm policy-check && pnpm pack-check",
+    "prepare": "lefthook install"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "lefthook": "^2.3.3",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vitest": "^5.1.2"
+  }
+}

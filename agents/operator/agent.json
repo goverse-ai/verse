@@ -1,0 +1,11 @@
+{
+  "slug": "operator",
+  "version": 1,
+  "name": "operator",
+  "description": "Run local files, terminal, browser, and desktop work.",
+  "model": "auto",
+  "packs": ["filesystem", "terminal", "browser", "desktop", "skill", "memory"],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/operator-work"],
+  "context": ["bot/context.md"]
+}

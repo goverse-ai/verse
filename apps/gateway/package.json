@@ -1,0 +1,27 @@
+{
+  "name": "@verse/gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@verse/agent-core": "workspace:*",
+    "@verse/computer-use": "workspace:*",
+    "@verse/memory": "workspace:*",
+    "@verse/observe": "workspace:*",
+    "@verse/providers": "workspace:*",
+    "@verse/shared": "workspace:*",
+    "@verse/tools": "workspace:*",
+    "@verse/git": "workspace:*",
+    "ws": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/ws": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:"
+  }
+}

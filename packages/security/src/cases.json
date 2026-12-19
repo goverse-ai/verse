@@ -1,0 +1,26 @@
+[
+  {
+    "name": "approval is not a tool error",
+    "body": { "ok": false, "summary": "approval_required" },
+    "isApproval": true,
+    "isToolError": false
+  },
+  {
+    "name": "rejected is not a tool error",
+    "body": { "ok": false, "summary": "rejected" },
+    "isApproval": false,
+    "isToolError": false
+  },
+  {
+    "name": "denied is not a tool error",
+    "body": { "ok": false, "summary": "denied" },
+    "isApproval": false,
+    "isToolError": false
+  },
+  {
+    "name": "failed is a tool error",
+    "body": { "ok": false, "summary": "failed" },
+    "isApproval": false,
+    "isToolError": true
+  }
+]

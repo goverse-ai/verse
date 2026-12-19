@@ -1,0 +1,11 @@
+{
+  "slug": "files",
+  "version": 1,
+  "name": "files",
+  "description": "Read and write files under an allowed root.",
+  "model": "auto",
+  "packs": ["filesystem", "skill", "memory"],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/file-work"],
+  "context": ["bot/context.md"]
+}

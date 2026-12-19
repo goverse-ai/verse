@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@source ".";
+
+:root {
+  --background: #161815;
+  --window: #1c211d;
+  --foreground: #f3ecda;
+  --rule: #3d4a3f;
+  --amber: #e4b15a;
+  --signal: #7dce9a;
+  --good: #7dce9a;
+  --bad: #ff8a78;
+  --warning: #e0c07a;
+  --muted: #c4c7b8;
+  --panel: #232924;
+  --ink: #161815;
+  --paper: #f3ecda;
+  --row: #2c342d;
+  --stone: #c8c2b4;
+  --lilac: #d7c4ff;
+  --gutter: 0.75rem;
+  --gutter-wide: 1.25rem;
+  --page: 72rem;
+  --font-geist: "Geist", "Segoe UI", sans-serif;
+  --font-geist-mono: "Geist Mono", "Cascadia Mono", Consolas, ui-monospace, monospace;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-window: var(--window);
+  --color-foreground: var(--foreground);
+  --color-brass: var(--amber);
+  --color-signal: var(--signal);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --color-warning: var(--warning);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-row: var(--row);
+  --color-stone: var(--stone);
+  --color-lilac: var(--lilac);
+  --font-sans: var(--font-geist);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist), "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--ink);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule) var(--background);
+}
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: none;
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "shell",
+  "version": 1,
+  "name": "shell",
+  "description": "Run terminal commands and inspect files on this machine.",
+  "model": "auto",
+  "packs": ["terminal", "filesystem", "skill", "memory"],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/shell-work"],
+  "context": ["bot/context.md"]
+}

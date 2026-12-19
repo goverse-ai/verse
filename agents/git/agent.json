@@ -1,0 +1,11 @@
+{
+  "slug": "git",
+  "version": 1,
+  "name": "git",
+  "description": "Clone, update, commit, push, and open GitHub pull requests on this machine.",
+  "model": "auto",
+  "packs": ["git", "filesystem", "terminal", "browser", "desktop", "skill", "mcp", "hub", "memory"],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/version-control", "bot/skills/install-tools", "bot/skills/hub-add"],
+  "context": ["bot/context.md"]
+}

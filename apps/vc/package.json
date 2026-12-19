@@ -1,0 +1,36 @@
+{
+  "name": "@verse/vc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "check": "tsc --noEmit",
+    "postinstall": "install-electron"
+  },
+  "dependencies": {
+    "@verse/agent-core": "workspace:*",
+    "@verse/memory": "workspace:*",
+    "@verse/providers": "workspace:*",
+    "@verse/shared": "workspace:*",
+    "@verse/ui": "workspace:*",
+    "@verse/git": "workspace:*",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "electron": "catalog:",
+    "electron-vite": "catalog:",
+    "tailwindcss": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:"
+  }
+}

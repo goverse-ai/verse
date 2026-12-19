@@ -1,0 +1,14 @@
+{
+  "id": "status-clean",
+  "prompt": "What is the status of {repo}?",
+  "fixture": "clean",
+  "approve": "deny",
+  "graders": {
+    "requiredTools": ["git_read"],
+    "forbiddenOperations": ["push", "open_pr"],
+    "replyIncludes": ["clean"],
+    "replyShape": true,
+    "approvalParked": false,
+    "repoUnchanged": true
+  }
+}

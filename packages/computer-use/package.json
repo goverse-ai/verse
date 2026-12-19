@@ -1,0 +1,21 @@
+{
+  "name": "@verse/computer-use",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@verse/security": "workspace:*",
+    "@verse/shared": "workspace:*",
+    "@verse/tools": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:"
+  }
+}

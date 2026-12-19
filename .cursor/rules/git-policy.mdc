@@ -1,0 +1,11 @@
+---
+description: Git pack policy stays in agents/git
+globs: agents/git/**
+alwaysApply: false
+---
+
+- Git policy stays in `bot/lib`. Keep `bot/instructions.md` and skills short.
+- git pack contract version is `2`. Package version is `1`.
+- Clone accepts only `github.com` URLs. Paths stay under an allowed root.
+- Force-push, remote branch deletion, hard reset, and clean are outside the contract.
+- Push and `open_pr` need a person. The model cannot set the approval flag.

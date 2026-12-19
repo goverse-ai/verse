@@ -1,0 +1,11 @@
+{
+  "slug": "connect",
+  "version": 1,
+  "name": "connect",
+  "description": "Use MCP connectors the person connected for this agent.",
+  "model": "auto",
+  "packs": ["mcp", "skill", "memory"],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/connector-work"],
+  "context": ["bot/context.md"]
+}

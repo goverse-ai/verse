@@ -1,0 +1,11 @@
+{
+  "slug": "notes",
+  "version": 1,
+  "name": "notes",
+  "description": "Keep short notes for this person.",
+  "model": "auto",
+  "packs": ["skill", "memory"],
+  "instructions": "bot/instructions.md",
+  "skills": ["bot/skills/note-taking"],
+  "context": ["bot/context.md"]
+}
